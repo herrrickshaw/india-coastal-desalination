@@ -40,7 +40,7 @@ Among the large coastal states, Tamil Nadu draws the largest share of its ground
 | Andhra Pradesh | 25.02 | 6.76 | 1.13 | 32 |
 | Goa | 0.31 | 0.03 | 0.04 | 23 |
 
-Source: [CGWB national compilation, 2025](https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/711d8d476bbf498cd90f8038e7371227.pdf), state-wise table. The Tamil Nadu tab uses the 2024 assessment, so its figures differ slightly.
+Source: [CGWB national compilation, 2025](https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/711d8d476bbf498cd90f8038e7371227.pdf), state-wise table. The [Tamil Nadu study](TAMIL_NADU.md) uses the 2024 assessment, so its figures differ slightly.
 
 ## Existing and planned desalination by state
 
@@ -86,7 +86,7 @@ West Bengal, Kerala, Goa and coastal Karnataka lack a route: their coastal water
 
 ## Method, confidence and sources
 
-This is a screening comparison, weaker than the Tamil Nadu tab for every other state. Only Tamil Nadu has a demand model and a scheme-by-scheme river audit.
+This is a screening comparison, weaker than the [Tamil Nadu study](TAMIL_NADU.md) for every other state. Only Tamil Nadu has a demand model and a scheme-by-scheme river audit.
 
 | Figure | Confidence | What would firm it up |
 | --- | --- | --- |

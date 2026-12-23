@@ -1,4 +1,4 @@
-"""Screening model behind the Tamil Nadu desalination assessment (README.md).
+"""Screening model behind the Tamil Nadu desalination assessment (TAMIL_NADU.md).
 
 Population: Census 2011, DES Tamil Nadu handbook. Everything else marked
 "assumption" is a planning assumption, not a measurement.
