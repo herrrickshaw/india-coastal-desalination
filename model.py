@@ -58,6 +58,31 @@ def river_water_freed():
     return {"low": a, "central": a + b / 2, "high": a + b}
 
 
+# All coastal states (ALL_COASTAL_STATES.md). Both tables are judgement ranges.
+CAPACITY_2035_MLD = {  # (low, high)
+    "Tamil Nadu": (2200, 2200), "Gujarat": (800, 1200),
+    "Maharashtra": (400, 1000), "Andhra Pradesh": (200, 500),
+    "Odisha": (100, 200), "Puducherry": (100, 150), "Karnataka": (30, 100),
+    "Kerala": (0, 50), "Islands": (0, 25),
+}
+FREED_MLD = {  # (low, high); all other states zero
+    "Gujarat Saurashtra-Kutch towns": (270, 600),
+    "Gujarat coastal industry": (100, 340), "Gujarat Surat-Hazira": (0, 200),
+    "Tamil Nadu": (280, 620), "Andhra Pradesh Vizag industry": (0, 90),
+}
+
+
+def all_states():
+    cap = [sum(v[i] for v in CAPACITY_2035_MLD.values()) for i in (0, 1)]
+    freed = [sum(v[i] for v in FREED_MLD.values()) for i in (0, 1)]
+    central = sum(freed) / 2
+    twh = [c * 1000 * AVAILABILITY * 365 * k / 1e9 for c, k in zip(cap, (3.5, 4.0))]
+    capex = [cap[0] * 9, cap[1] * 12]  # Rs crore
+    return {"capacity_mld": cap, "freed_mld": freed, "freed_central_mld": central,
+            "freed_central_mcm": central * 365 / 1000, "power_twh": twh,
+            "capex_crore": capex}
+
+
 if __name__ == "__main__":
     for name, mld in coastal_demand_2035().items():
         print(f"{name:16s} {mld:7.0f} MLD")
@@ -68,3 +93,6 @@ if __name__ == "__main__":
         print(f"freed {name:8s} {mld:4.0f} MLD  {mcm:4.0f} MCM  {mcm / 28.317:.1f} TMC")
     power = 2200 * 1000 * AVAILABILITY * 3.75 * 365 / 1e9
     print(f"power at 2200 MLD: {power:.1f} TWh a year")
+    print("all coastal states:")
+    for name, value in all_states().items():
+        print(f"  {name}: {value}")

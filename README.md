@@ -1,6 +1,6 @@
 # Tamil Nadu water use and seawater desalination potential
 
-Dec 23, 2026. Reproduce the estimates with `python3 model.py`.
+Dec 23, 2026. Reproduce the estimates with `python3 model.py`. For the other coastal states see [ALL_COASTAL_STATES.md](ALL_COASTAL_STATES.md).
 
 ## Bottom line
 
